@@ -7,7 +7,7 @@ tool github.com/egoist/mygo/cmd/mygo
 require (
 	github.com/ebitengine/purego v0.11.3
 	github.com/egoist/mygo v0.10.0
-	github.com/go-macos/objc v0.12.0
+	github.com/go-macos/objc v0.13.0
 )
 
 require (
